@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tutorials | Foodpanda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:wght@600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/nav.css">
+</head>
+<body>
+  <header class="site">
+    <a class="brand" href="index.html"><img src="images/panda logo.png" alt="" width="60" height="30"><span><span class="food">food</span><span class="panda">panda</span></span></a>
+    <nav aria-label="Main">
+      <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="tutorial.html" aria-current="page">Tutorials</a></li>
+          <li><a href="benefits.html">Benefits &amp; Risks</a></li>
+          <li><a href="survey.html">Survey</a></li>
+          <li><a href="results.html">Results</a></li>
+          <li><a href="about.html">About Us</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Step-by-step tutorials</h1>
+    <p class="lede">Each tutorial is a complete task, from opening the app to the final result. </p>
+
+    <section>
+      <h2>The four stages of an order</h2>
+      <p>Each tutorial below follows an order through these stages. Use this strip to check where you are.</p>
+      <ol class="order-status">
+        <li class="done"><img src="images/order-placed.jpg" alt="Icon for stage 1: order placed"><span>1. Order placed</span></li>
+        <li><img src="images/preparing.jpg" alt="Icon for stage 2: restaurant preparing"><span>2. Restaurant preparing</span></li>
+        <li><img src="images/rider-picked-up.jpg" alt="Icon for stage 3: rider picked up the order"><span>3. Rider picked up</span></li>
+        <li><img src="images/delivered.jpg" alt="Icon for stage 4: order delivered"><span>4. Delivered</span></li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Tutorial 1: Place a food order from Foodpanda</h2>
+      <div class="steps">
+        <ol>
+          <li>Open the app.</li>
+          <li>Log in or sign up with your email address.</li>
+          <li>Set your location by entering your delivery address.</li>
+          <li>Browse the restaurants, or use the search bar to find a specific dish or restaurant.</li>
+          <li>Tap an item to add it to your cart.</li>
+          <li>Open the cart and tap Checkout to review your items and total.</li>
+          <li>Select a payment method.</li>
+          <li>Tap Place order.</li>
+          <li>Track your order on the map until it reaches you.</li>
+          <li>When your order arrives, enjoy your meal and rate the order.</li>
+        </ol>
+      </div>
+      <figure>
+    <video controls width="100%" preload="metadata">
+        <source src="videos/tutorial1-food-order.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    <figcaption>
+        Video tutorial: How to place a food order on Foodpanda.
+    </figcaption>
+</figure>
+    <section>
+      <h2>Tutorial 2: Order groceries from Panda Mart</h2>
+      <div class="steps">
+        <ol>
+          <li>Open the app and go to the Shops tab at the top of the screen.</li>
+          <li>Choose a grocery store near your address.</li>
+          <li>Browse the products, then tap an item to add it to your cart.</li>
+          <li>Open the cart and tap Checkout to review your items and total.</li>
+          <li>Choose a payment method and tap Place order.</li>
+        </ol>
+      </div>
+      <figure>
+        <video controls preload="metadata" width="100%" aria-describedby="pm-video-cap">
+          <source src="videos/pandamart-tutorial.mp4" type="video/mp4">
+          Your browser does not support the video tag. <a href="videos/pandamart-tutorial.mp4">Download the video</a>.
+        </video>
+        <figcaption id="pm-video-cap">Video: How to order in Panda Mart, step by step. The video shows the Panda Mart steps from downloading the app to paying for the order.</figcaption>
+      </figure>
+      <p class="example"><strong>Worked example:</strong> Bilal needs milk, bread, and eggs. He opens a grocery store in the Shops tab, adds three items, and checks that the cart total includes delivery before he places the order.</p>
+    </section>
+
+
+
+    <section>
+      <h2>Was this tutorial helpful?</h2>
+      <form action="#" method="post" onsubmit="event.preventDefault(); this.insertAdjacentHTML('beforeend', '<p><strong>Thank you. This is a demo form, so your answer was not sent.</strong></p>');">
+        <fieldset>
+          <legend>Which tutorial did you read?</legend>
+          <label><input type="radio" name="tutorial" value="order" checked> Place a food order</label>
+          <label><input type="radio" name="tutorial" value="mart"> Order from Panda Mart</label>
+          <label><input type="radio" name="tutorial" value="track"> Track a delivery</label>
+        </fieldset>
+        <fieldset>
+          <legend>Was this tutorial helpful?</legend>
+          <label><input type="radio" name="helpful" value="yes"> Yes</label>
+          <label><input type="radio" name="helpful" value="no"> No</label>
+        </fieldset>
+        <fieldset>
+          <legend>How did you find the steps?</legend>
+          <label for="rating">Rating</label>
+          <select id="rating" name="rating">
+            <option value="">Choose one</option>
+            <option>Very clear</option>
+            <option>Mostly clear</option>
+            <option>Confusing</option>
+          </select>
+        </fieldset>
+        <fieldset>
+          <legend>Comments</legend>
+          <label for="comments">What would make this tutorial easier to follow?</label>
+          <textarea id="comments" name="comments"></textarea>
+        </fieldset>
+        <button type="submit">Submit feedback</button>
+      </form>
+    </section>
+  </main>
+  <footer class="site">
+    <a class="brand-footer" href="index.html"><img src="images/foodpanda Icon.png" alt="" width="36" height="36"><span>foodpanda</span></a>
+    <p class="tagline">Good Food. Good Mood.</p>
+    <p class="taglines">Fast Delivery <span aria-hidden="true">|</span> Easy Ordering <span aria-hidden="true">|</span> Great Choices</p>
+    <p class="copy">&copy; 2026 Foodpanda Educational Website Project. All Rights Reserved.</p>
+    <p class="disclaimer">This is an independent educational student project and is not an official Foodpanda website.</p>
+  </footer>
+</body>
+</html>
